@@ -3,8 +3,11 @@
 Ứng dụng desktop quản lý hoạt động bán sách: tài khoản và đăng nhập, nhân viên, khách hàng, sách, nhà cung cấp, nhà xuất bản, tác giả, thể loại, phiếu nhập/xuất, khuyến mãi, phân quyền và thống kê. Dự án được xây dựng bằng Java Swing, theo mô hình phân lớp BUS – DAO – DTO và lưu dữ liệu trong MySQL/MariaDB.
 
 ## Thành viên nhóm
+1- mssv: 3124410010 - Võ Quốc Anh
+2- mssv: 3124410006 - Lưu Trọng Thái Anh
+3- mssv: 3124720024 - Nguyễn Đăng Hoàng
+4- mssv: 3124410021 - Võ Hoàng Hiểu Băng
 
-- Võ Quốc Anh
 
 ## Tính năng chính
 
